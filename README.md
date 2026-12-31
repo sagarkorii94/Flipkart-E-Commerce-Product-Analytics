@@ -125,7 +125,7 @@ The dashboard helps analyse:
 
 ### Page 1 – E-Commerce Overview
 
-![Overview Dashboard](PowerBI/Overview.png)
+![Overview Dashboard]([PowerBI/Overview.png](https://github.com/sagarkorii94/Flipkart-E-Commerce-Product-Analytics/blob/main/PowerBi/Overview.png)
 
 ### Page 2 – Category & Brand Analysis
 
