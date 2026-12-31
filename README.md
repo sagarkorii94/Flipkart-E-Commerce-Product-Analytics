@@ -125,15 +125,15 @@ The dashboard helps analyse:
 
 ### Page 1 – E-Commerce Overview
 
-![Overview Dashboard]([PowerBI/Overview.png](https://github.com/sagarkorii94/Flipkart-E-Commerce-Product-Analytics/blob/main/PowerBi/Overview.png)
+![Overview Dashboard](https://github.com/sagarkorii94/Flipkart-E-Commerce-Product-Analytics/blob/main/PowerBi/Overview.png)
 
 ### Page 2 – Category & Brand Analysis
 
-![Category and Brand Dashboard](PowerBI/Category%20%26%20Brand%20Analysis.png)
+![Category and Brand Dashboard]([PowerBI/Category%20%26%20Brand%20Analysis.png](https://github.com/sagarkorii94/Flipkart-E-Commerce-Product-Analytics/blob/main/PowerBi/Category%20%26%20Brand%20Analysis.png))
 
 ### Page 3 – Pricing & Rating Analysis
 
-![Pricing and Rating Dashboard](PowerBI/Pricing%20%26%20Rating%20Analysis.png)
+![Pricing and Rating Dashboard]([PowerBI/Pricing%20%26%20Rating%20Analysis.png](https://github.com/sagarkorii94/Flipkart-E-Commerce-Product-Analytics/blob/main/PowerBi/Pricing%20%26%20Rating%20Analysis.png))
 
 ## Project Structure
 
