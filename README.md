@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project focuses on analysing Flipkart's e-commerce product catalogue to identify insights related to product categories, brand distribution, pricing patterns, discounts, and customer product ratings.
+This project focuses on analysing Flipkart's e-commerce product catalogue to identify insights related to product categories, brand distribution, pricing patterns, discounts, and product ratings.
 
 Using Python for data cleaning, SQL for data analysis, and Power BI for interactive visualisation, this project demonstrates an end-to-end data analytics workflow.
 
@@ -21,7 +21,7 @@ Using Python for data cleaning, SQL for data analysis, and Power BI for interact
 
 ## Dataset Information
 
-- **Dataset:** Flipkart E-commerce Product Dataset
+- **Dataset:** Flipkart E-Commerce Product Dataset
 - **Original Records:** 20,000
 - **Data Type:** Product catalogue information
 - **Format:** CSV
@@ -60,7 +60,7 @@ Used SQL Server to perform product-level analysis using:
 - Window functions
 - Conditional logic
 
-**Business questions explored:**
+**Business Questions Explored:**
 
 - Which product categories contain the most products?
 - Which brands have the largest product catalogue?
@@ -71,7 +71,7 @@ Used SQL Server to perform product-level analysis using:
 
 ### 3. Power BI Dashboard Development
 
-Developed an interactive three-page dashboard.
+Developed a three-page interactive dashboard.
 
 **Page 1 – E-Commerce Overview**
 - Total Products
@@ -112,7 +112,7 @@ Added interactive slicers and page navigation to support dynamic analysis.
 
 ## Key Insights
 
-The project enables analysis of:
+The dashboard helps analyse:
 
 - Product concentration across categories and brands.
 - Differences between retail and discounted prices.
@@ -121,26 +121,24 @@ The project enables analysis of:
 - Product rating patterns.
 - Product catalogue characteristics.
 
-*Actual findings and numerical insights can be added after validating the completed dashboard.*
-
 ## Dashboard Preview
 
 ### Page 1 – E-Commerce Overview
 
-[![Overview]PowerBi/Overview.png
+![Overview Dashboard](PowerBI/Overview.png)
 
 ### Page 2 – Category & Brand Analysis
 
-[![Category and Brand Dashboard](Screenshots/category-brand.png)](https://github.com/sagarkorii94/Flipkart-E-Commerce-Product-Analytics/blob/main/PowerBi/Category%20%26%20Brand%20Analysis.png)
+![Category and Brand Dashboard](PowerBI/Category%20%26%20Brand%20Analysis.png)
 
 ### Page 3 – Pricing & Rating Analysis
 
-[![Pricing and Rating Dashboard](Screenshots/pricing-rating.png)](https://github.com/sagarkorii94/Flipkart-E-Commerce-Product-Analytics/blob/main/PowerBi/Pricing%20%26%20Rating%20Analysis.png)
+![Pricing and Rating Dashboard](PowerBI/Pricing%20%26%20Rating%20Analysis.png)
 
 ## Project Structure
 
 ```text
-Flipkart-Ecommerce-Analytics/
+Flipkart-E-Commerce-Product-Analytics/
 │
 ├── Dataset/
 │   └── flipkart_com-Data_Set.csv
@@ -155,9 +153,9 @@ Flipkart-Ecommerce-Analytics/
 │   └── dashboard.pbix
 │
 ├── Screenshots/
-│   ├── overview.png
-│   ├── category-brand.png
-│   └── pricing-rating.png
+│   ├── Overview.png
+│   ├── Category & Brand Analysis.png
+│   └── Pricing & Rating Analysis.png
 │
 └── README.md
 ```
@@ -178,12 +176,12 @@ Flipkart-Ecommerce-Analytics/
 
 This project demonstrates how raw e-commerce product data can be transformed into structured analytical information and interactive business intelligence dashboards.
 
-It showcases practical experience in Python, SQL, and Power BI, with a focus on product catalogue analysis, pricing insights, brand distribution, and data-driven reporting.
+It showcases practical skills in Python, SQL, and Power BI, with a focus on product catalogue analysis, pricing insights, brand distribution, and data-driven reporting.
 
 ---
 
 **Author:** Sagar Kori
 
-**GitHub:** https://github.com/sagarkorii94
+**GitHub:** [github.com/sagarkorii94](https://github.com/sagarkorii94)
 
-**LinkedIn:** https://www.linkedin.com/in/sagar-kori/
+**LinkedIn:** [linkedin.com/in/sagar-kori](https://www.linkedin.com/in/sagar-kori/)
