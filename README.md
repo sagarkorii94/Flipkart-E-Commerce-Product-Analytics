@@ -127,7 +127,7 @@ The project enables analysis of:
 
 ### Page 1 – E-Commerce Overview
 
-![img alt]https://github.com/sagarkorii94/Flipkart-E-Commerce-Product-Analytics/blob/main/PowerBi/Overview.png
+[![Overview]PowerBi/Overview.png
 
 ### Page 2 – Category & Brand Analysis
 
